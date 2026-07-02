@@ -9,7 +9,7 @@ jobs:
   check-if-updated:
     name: Ensure PR branch includes all commits from quark-main
     runs-on: ubuntu-latest
-    if: github.event_name == 'pull_request' && github.base_ref == 'quark-main'
+    if: github.event_name == 'pull_request' && github.base_ref == 'main'
     steps:
       - uses: actions/checkout@v4
         with:
